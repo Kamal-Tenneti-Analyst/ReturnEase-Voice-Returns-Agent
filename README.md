@@ -4,7 +4,7 @@
 
 ## Problem
 Return requests follow the same steps each time, and agents repeat the same questions.
-
+![image alt](https://github.com/Kamal-Tenneti-Analyst/ReturnEase-Voice-Returns-Agent/blob/b785556d9a05644959627c4bf5a913d2a65741c2/Screenshot%202026-12-26%20121921.png)
 ## Solution
 An agent in IBM watsonx Orchestrate guides the customer through a return, one question at a time, with voice set up using Deepgram.
 
